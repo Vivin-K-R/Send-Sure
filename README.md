@@ -1,0 +1,1 @@
+A platform built with HTML, CSS, PHP, that enables users to send parcels by entering sender and recipient details, with real-time tracking using a unique tracking ID. Includes admin functionality to manage consignments and pricing based on parcel weight. Majorly contributed to backend development and database integration.
